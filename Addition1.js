@@ -1,0 +1,16 @@
+////////////////////////////////////////////////////////////////////////////////
+//
+// File        :  Addition1.js
+// Description :  Adds two numbers and prints the result
+// Author      :  Ishwari Pravin Jadhav
+// Date        :  15/07/2025
+//
+////////////////////////////////////////////////////////////////////////////////
+
+let no1 = 10
+let no2 = 11
+
+let ans = 0;
+ans = no1 + no2
+
+console.log("Addition is:"+ans)
