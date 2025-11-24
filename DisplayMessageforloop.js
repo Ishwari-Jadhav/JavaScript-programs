@@ -1,0 +1,15 @@
+////////////////////////////////////////////////////////////////////////////////
+//
+// File        :  DisplayMessageforloop.js
+// Description :  Prints "Jay Ganesh..." 5 times using a for loop
+// Author      :  Ishwari Pravin Jadhav
+// Date        :  15/07/2025
+//
+////////////////////////////////////////////////////////////////////////////////
+
+let data = "Jay Ganesh..."
+
+for(let i = 1;i <= 5;i++)
+{
+    console.log(data)
+}
